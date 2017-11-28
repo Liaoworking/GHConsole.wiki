@@ -1,6 +1,8 @@
-#GHConsole
-简单、便捷的将控制台打印的内容显示到你的app上不起眼的地方，可通过双击全屏显示log日志。对于开发过程测试过程中的小伙伴查看log日志，检查后台接口提供了一种更方便、无线的方式。
-项目上线注释掉GHConsole启动代码即可
+# GHConsole
+
+     简单、便捷的将控制台打印的内容显示到你的app上不起眼的地方，可通过双击全屏显示log日志。
+     对于开发过程测试过程中的小伙伴查看log日志，检查后台接口提供了一种更方便、无线的方式。
+     # 项目上线注释掉GHConsole启动代码即可
 
 [![Pod Version](https://img.shields.io/badge/Pod-1.4.0-6193DF.svg)](https://cocoapods.org/)
 ![Swift Version](https://img.shields.io/badge/xCode-9.1+-blue.svg)
@@ -64,6 +66,7 @@ GGLog(@"%@",parametersDict);
 GGLog(@"%@",responsJSON);
 ```
 当你双击屏幕右边的GHConsole GHConsole便会全屏显示。同理双击退出全屏显示.
+
 ![Alt text](http://img.njbanban.com/GHOwn/67732829-C757-49AB-B7A4-2089124C580E.png)
 
 #### 停止使用GHConsole
