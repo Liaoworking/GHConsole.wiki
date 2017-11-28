@@ -1,5 +1,16 @@
-# GHConsole
 
+
+# 场景问题描述：
+
+       常规的开发过程中，只有在手机连接电脑调试时才能够看到打印日志。一旦手机与电脑失去连接便不知道app控制台NSLog 输出了什么。
+
+       在开发和提交测试的过程中，看不到控制台打印出的日志很难去对部分bug进行定位和把锅甩后台。
+
+       为解决这种开发和测试人员测试过程中的不便，可使用GHConsole 框架解决这种问题。
+
+
+
+# GHConsole
      简单、便捷的将控制台打印的内容显示到你的app上不起眼的地方，可通过双击全屏显示log日志。
      对于开发过程测试过程中的小伙伴查看log日志，检查后台接口提供了一种更方便、无线的方式。
      # 项目上线注释掉GHConsole启动代码即可
@@ -95,7 +106,6 @@ GGLog(@"%@",responsJSON);
 ## 元数据
 
 LiaoWorking - [Blog](https://liaoworking.com) - [FB](https://www.facebook.com/guanghui.liao.3)
-
 
 
 
