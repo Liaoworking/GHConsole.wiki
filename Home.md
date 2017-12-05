@@ -94,6 +94,16 @@ GGLog(@"%@",responsJSON);
 //[[GHConsole sharedConsole]startPrintLog];
 ```
 
+#### 优点
+GHConsole显示在你app中不起眼的位置，完全不会影响日常开发，多种动画手势，双击全屏方便查看控制台打印内容。
+
+整个框架仅仅包括
+
+**GHConsole.h**
+
+**GHConsole.m**     
+两个文件 方便添加及移除。
+
 #### 配置
 
 因为GHConsole的使用目的以及集成方法太简单，就没有任何的相关配置。如有你有任何的开发上的需求 可以通过git或者直接给我发邮件联系我。
@@ -106,7 +116,6 @@ GGLog(@"%@",responsJSON);
 ## 元数据
 
 LiaoWorking - [Blog](https://liaoworking.com) - [FB](https://www.facebook.com/guanghui.liao.3)
-
 
 
 
